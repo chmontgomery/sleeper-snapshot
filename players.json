@@ -39,6 +39,11 @@
     "position": "RB",
     "team": "HOU"
   },
+  "11306": {
+    "name": "Xavier Gipson",
+    "position": "WR",
+    "team": "NYG"
+  },
   "11435": {
     "name": "Emanuel Wilson",
     "position": "RB",
@@ -254,6 +259,11 @@
     "position": "WR",
     "team": "CHI"
   },
+  "12522": {
+    "name": "Cam Ward",
+    "position": "QB",
+    "team": "TEN"
+  },
   "12526": {
     "name": "Tetairoa McMillan",
     "position": "WR",
@@ -393,6 +403,11 @@
     "name": "Denzel Boston",
     "position": "WR",
     "team": "CLE"
+  },
+  "13394": {
+    "name": "Josh Cameron",
+    "position": "WR",
+    "team": "JAX"
   },
   "13414": {
     "name": "Kaelon Black",
@@ -628,6 +643,11 @@
     "name": "Tony Pollard",
     "position": "RB",
     "team": "TEN"
+  },
+  "5995": {
+    "name": "Justice Hill",
+    "position": "RB",
+    "team": "BAL"
   },
   "6130": {
     "name": "Devin Singletary",
