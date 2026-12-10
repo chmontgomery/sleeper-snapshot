@@ -84,6 +84,11 @@
     "position": "RB",
     "team": "PHI"
   },
+  "11579": {
+    "name": "Audric Estime",
+    "position": "RB",
+    "team": "NO"
+  },
   "11581": {
     "name": "MarShawn Lloyd",
     "position": "RB",
@@ -179,6 +184,11 @@
     "position": "QB",
     "team": "LV"
   },
+  "11729": {
+    "name": "Sione Vaki",
+    "position": "RB",
+    "team": "DET"
+  },
   "11783": {
     "name": "Ryan Flournoy",
     "position": "WR",
@@ -213,6 +223,11 @@
     "name": "Corey Kiner",
     "position": "RB",
     "team": "NE"
+  },
+  "12492": {
+    "name": "Pat Bryant",
+    "position": "WR",
+    "team": "DEN"
   },
   "12493": {
     "name": "Oronde Gadsden",
@@ -378,6 +393,11 @@
     "name": "Caleb Douglas",
     "position": "WR",
     "team": "MIA"
+  },
+  "13297": {
+    "name": "Reggie Virgil",
+    "position": "WR",
+    "team": "ARI"
   },
   "13298": {
     "name": "KC Concepcion",
