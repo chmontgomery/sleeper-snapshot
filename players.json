@@ -204,6 +204,11 @@
     "position": "RB",
     "team": "CLE"
   },
+  "12472": {
+    "name": "Raheim Sanders",
+    "position": "RB",
+    "team": "CLE"
+  },
   "12474": {
     "name": "Woody Marks",
     "position": "RB",
@@ -488,6 +493,11 @@
     "name": "Stefon Diggs",
     "position": "WR",
     "team": "WAS"
+  },
+  "2505": {
+    "name": "Darren Waller",
+    "position": "TE",
+    "team": "CAR"
   },
   "3161": {
     "name": "Carson Wentz",
@@ -824,6 +834,11 @@
     "position": "RB",
     "team": "NE"
   },
+  "7694": {
+    "name": "Tommy Tremble",
+    "position": "TE",
+    "team": "CAR"
+  },
   "8110": {
     "name": "Jake Ferguson",
     "position": "TE",
@@ -988,6 +1003,11 @@
     "name": "Bryce Young",
     "position": "QB",
     "team": "CAR"
+  },
+  "9229": {
+    "name": "Anthony Richardson Sr.",
+    "position": "QB",
+    "team": "IND"
   },
   "9480": {
     "name": "Brenton Strange",
