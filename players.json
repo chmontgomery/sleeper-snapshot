@@ -109,6 +109,11 @@
     "position": "RB",
     "team": "LAR"
   },
+  "11588": {
+    "name": "Jawhar Jordan",
+    "position": "RB",
+    "team": "HOU"
+  },
   "11603": {
     "name": "AJ Barner",
     "position": "TE",
@@ -993,6 +998,11 @@
     "name": "Chase Brown",
     "position": "RB",
     "team": "CIN"
+  },
+  "9225": {
+    "name": "Tank Bigsby",
+    "position": "RB",
+    "team": "PHI"
   },
   "9226": {
     "name": "De'Von Achane",
